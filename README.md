@@ -72,7 +72,7 @@ The following reference presets are from the RDR2 texture workflow used during d
 
 ## Suggested workflow tools
 
-- An image editor for preparing the original artwork.
+- An image editor like (paint.net) for preparing the original artwork.
 - Blender with the appropriate Sollumz fork for model materials and shaders.
 - CodeX or other native-resource tools where required by your game export workflow.
 - RedM or FiveM for in-game testing.
